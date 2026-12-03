@@ -21,6 +21,9 @@ Spring Boot және Spring Security негізінде жасалған қау�
 
 ## API Endpoints
 - POST /api/auth/register — Жаңа пайдаланушыны тіркеу
+- ## Жұмыс скриншоты
+![Test Screenshot](docs/screenshot.png)
+
 - POST /api/auth/login — Жүйеге кіру
 - GET /api/auth/logs/{username} — Аудит журналын көру
 
